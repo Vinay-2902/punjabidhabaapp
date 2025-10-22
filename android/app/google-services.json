@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445678547543",
+    "project_id": "punjabidhaba-cca5e",
+    "storage_bucket": "punjabidhaba-cca5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445678547543:android:78b12371759930034da912",
+        "android_client_info": {
+          "package_name": "com.punjabidhaba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcUJfzdtpQKEXyR0lcuSUUbbFUm0ChflA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
